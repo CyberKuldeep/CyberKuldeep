@@ -6,7 +6,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=700&lines=Breaking+Security+Barriers+%F0%9F%94%90;Think+Like+An+Attacker%2C+Secure+Like+A+Defender;Web+%7C+API+%7C+Network+%7C+Mobile+Security;Building+Veylance+Security+%F0%9F%9B%A1%EF%B8%8F)](https://github.com/CyberKuldeep)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Veylance%20Security-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://veylancesecurity.com/)
+[![Founder](https://img.shields.io/badge/Portfolio-Veylance%20Security-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://veylancesecurity.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kuldeep%20Pal-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kuldeeppal/)
 [![GitHub](https://img.shields.io/badge/GitHub-CyberKuldeep-181717?style=for-the-badge&logo=github)](https://github.com/CyberKuldeep)
 [![YouTube](https://img.shields.io/badge/YouTube-CyberKuldeep-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@cyberkuldeep)
